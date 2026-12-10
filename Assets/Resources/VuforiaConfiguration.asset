@@ -13,17 +13,17 @@ MonoBehaviour:
   m_Name: VuforiaConfiguration
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.VuforiaConfiguration
   vuforia:
-    vuforiaLicenseKey: 
+    vuforiaLicenseKey: ATPBLUb/////AAABmSi4Y2zz6kEgu4rJkhy6R9Ecd1/on/U/1eIncUMS5GbvNuv8SxemZxuERG5g7hyhb+bDoVD0UVis5BD3csTqvr3KH8H0ZixevoI4OrEXYempqau1N0jLKqwJzwrjzVCwtVD3yqQwYc5vxvnH1HRh8iPXU0GpJvhjJSLyV+VNeRD75FkkBZy9hszoncz6RGwIQhh+39drcyWOEybHxbC8Db9IOjLAwd9/Ao4MAkflYqmVREM+VldGrqnfEmkeM2LGRlGKAuBkC3x2PKS0pjU7tu1z1vVMpobkL5HzsREuY8p/wy9Hjr0hDJc3Aj9expAJ3t3/wOuikh9QEBiXhIYXKy8KEUTS+Et56ECQ7HjCtzYV
     ufoLicenseKey: QWExQTdNdi8vLy8vQUFBQUtONDRBNE9yNlVHS21BeWlEWlRLNE1CSWlrVlc4bTJ5dVQxTmRYSHVSNWRsVC9rS0s1NHVvK1FLTlR0OGg4aUJUNnNBMXdLYjRoaEs4YTRFaHdvY2kwSVZRRHZEc3JvczR4bEkzem5PNXZReWV2UEVBVnk0N0hUYm04M1diMVRoUlhoU28yais0VnRUUFl2aGVJckl4dXZJZHo3NkdzMmtQc2xxaWJia3NZQmlnSUswT3JwcGMyRXRQQjhFMjY2bndvNU9LQnFYV1BKYUM0R1JiamhOQmVlbmpWVWdNdlRkcHlZdlRlbVNkWkFVUzNMUUkxQldMeGdZQ0MzZTI3b3huOEsxaC9BQURwU3h3QkplUkEzd2NEaTJzZ3FycGE4dSt6Mk12a3VwN0dHYkY2WlhQa3NTcVJ6d2xsUytwMGFEQ2I3V2Z2NGxVZkJUQi9LWTVQRkViYVo5TjBKL2hENTlTUkxRZy9mODVEWDE=
     delayedInitialization: 0
     cameraFocusModeSetting: 2
     cameraDeviceModeSetting: -1
-    maxSimultaneousImageTargets: 1
+    maxSimultaneousImageTargets: 2
     virtualSceneScaleFactor: 1
     modelTargetRecoWhileExtendedTracked: 1
     shareRecordingsInITunes: 0
     logLevel: 0
-    version: 1.0.0
+    version: 11.4.4
     eulaAcceptedVersions: '{"Values":["11.4"]}'
   database:
     disableModelExtraction: 0
